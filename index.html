@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PyLearn — Learn Python</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="#"><span class="brand-icon">Py</span> PyLearn</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="navLinks">
+      <a href="#home" class="active">Home</a>
+      <a href="#lessons">Lessons</a>
+      <a href="#practice">Practice</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="nav-cta" href="#lessons">Start learning <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR JOURNEY STARTS HERE</div>
+        <h1>Learn Python.<br><span>Build anything.</span></h1>
+        <p class="hero-text">A friendly, step-by-step way to learn one of the world's most popular programming languages. Start with the basics and grow your skills one lesson at a time.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#lessons">Explore lessons <span>→</span></a>
+          <a class="text-link" href="#practice">Try a quick challenge <span>↗</span></a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12+</strong><span>Beginner lessons</span></div>
+          <div><strong>100%</strong><span>Beginner friendly</span></div>
+          <div><strong>∞</strong><span>Things to create</span></div>
+        </div>
+      </div>
+      <div class="code-card">
+        <div class="code-top"><div class="window-dots"><i></i><i></i><i></i></div><span>hello_world.py</span><span class="python-mark">● Python</span></div>
+        <div class="code-body">
+          <div class="code-line"><span class="line-no">1</span><code><b class="purple">print</b>(<b class="green">"Hello, world!"</b>)</code></div>
+          <div class="code-line"><span class="line-no">2</span><code></code></div>
+          <div class="code-line"><span class="line-no">3</span><code><b class="comment"># Your coding journey begins</b></code></div>
+          <div class="code-line"><span class="line-no">4</span><code><b class="purple">print</b>(<b class="green">"Let's build something!"</b>)</code></div>
+        </div>
+        <div class="code-output"><span>OUTPUT</span><p>Hello, world!</p><p>Let's build something!</p><span class="cursor"></span></div>
+        <div class="floating-badge"><span>🐍</span><div><strong>Python</strong><small>Simple. Powerful. Fun.</small></div></div>
+      </div>
+    </section>
+
+    <section class="learning-strip">
+      <span>NO EXPERIENCE NEEDED</span><b>✳</b><span>LEARN AT YOUR OWN PACE</span><b>✳</b><span>MAKE REAL PROJECTS</span><b>✳</b><span>KEEP EXPLORING</span>
+    </section>
+
+    <section class="section lessons-section" id="lessons">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE LEARNING PATH</div><h2>Start with the <span>basics.</span></h2></div>
+        <p>Follow the lessons in order or choose a topic that interests you. Every expert was once a beginner.</p>
+      </div>
+      <div class="lesson-grid">
+        <article class="lesson-card featured">
+          <div class="lesson-top"><span class="lesson-number">01</span><span class="lesson-icon">⌘</span></div>
+          <span class="tag">START HERE</span><h3>Introduction to Python</h3>
+          <p>Discover what Python is, where it is used, and why developers love it.</p>
+          <div class="lesson-meta"><span>◷ 10 min</span><span>Beginner</span></div>
+          <button class="lesson-link" data-topic="Introduction to Python">Open lesson <span>→</span></button>
+        </article>
+        <article class="lesson-card">
+          <div class="lesson-top"><span class="lesson-number">02</span><span class="lesson-icon orange">Aa</span></div>
+          <span class="tag">FUNDAMENTALS</span><h3>Variables & Data Types</h3>
+          <p>Learn how to store information using strings, numbers, and booleans.</p>
+          <div class="lesson-meta"><span>◷ 15 min</span><span>Beginner</span></div>
+          <button class="lesson-link" data-topic="Variables & Data Types">Open lesson <span>→</span></button>
+        </article>
+        <article class="lesson-card">
+          <div class="lesson-top"><span class="lesson-number">03</span><span class="lesson-icon pink">ƒ</span></div>
+          <span class="tag">FUNDAMENTALS</span><h3>Operators</h3>
+          <p>Use arithmetic, comparison, and logical operators in your programs.</p>
+          <div class="lesson-meta"><span>◷ 12 min</span><span>Beginner</span></div>
+          <button class="lesson-link" data-topic="Operators">Open lesson <span>→</span></button>
+        </article>
+        <article class="lesson-card">
+          <div class="lesson-top"><span class="lesson-number">04</span><span class="lesson-icon blue">⇄</span></div>
+          <span class="tag">CONTROL FLOW</span><h3>Conditional Statements</h3>
+          <p>Make decisions in your code with if, elif, and else statements.</p>
+          <div class="lesson-meta"><span>◷ 18 min</span><span>Beginner</span></div>
+          <button class="lesson-link" data-topic="Conditional Statements">Open lesson <span>→</span></button>
+        </article>
+        <article class="lesson-card">
+          <div class="lesson-top"><span class="lesson-number">05</span><span class="lesson-icon green">↻</span></div>
+          <span class="tag">CONTROL FLOW</span><h3>Loops</h3>
+          <p>Repeat tasks efficiently using for loops and while loops.</p>
+          <div class="lesson-meta"><span>◷ 20 min</span><span>Beginner</span></div>
+          <button class="lesson-link" data-topic="Loops">Open lesson <span>→</span></button>
+        </article>
+        <article class="lesson-card">
+          <div class="lesson-top"><span class="lesson-number">06</span><span class="lesson-icon yellow">✳</span></div>
+          <span class="tag">NEXT STEP</span><h3>Functions</h3>
+          <p>Organize your code into reusable blocks with Python functions.</p>
+          <div class="lesson-meta"><span>◷ 20 min</span><span>Beginner</span></div>
+          <button class="lesson-link" data-topic="Functions">Open lesson <span>→</span></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="practice-section" id="practice">
+      <div class="practice-copy">
+        <div class="eyebrow">A LITTLE PRACTICE</div>
+        <h2>Ready for your<br><span>first challenge?</span></h2>
+        <p>What will this Python code display? Choose your answer and check your understanding.</p>
+        <div class="challenge-count">CHALLENGE 01 <span>•</span> PRINT FUNCTION</div>
+      </div>
+      <div class="quiz-card">
+        <div class="quiz-code"><span class="code-label">PYTHON</span><pre>name = "Alex"
+print("Hello, " + name)</pre></div>
+        <h3>What is the output?</h3>
+        <div class="answer-list" id="answers">
+          <button class="answer" data-answer="A"><span>A</span> Hello, name</button>
+          <button class="answer" data-answer="B"><span>B</span> Hello, Alex</button>
+          <button class="answer" data-answer="C"><span>C</span> Alex, Hello</button>
+          <button class="answer" data-answer="D"><span>D</span> Error</button>
+        </div>
+        <p class="quiz-feedback" id="feedback" aria-live="polite">Select an answer to see if you're correct.</p>
+        <button class="reset-quiz" id="resetQuiz">Try again ↻</button>
+      </div>
+    </section>
+
+    <section class="about-section section" id="about">
+      <div class="about-icon">Py</div>
+      <div><div class="eyebrow">WHY PYTHON?</div><h2>Big ideas start with<br><span>simple code.</span></h2></div>
+      <p>Python is known for its readable syntax and wide range of uses—from websites and automation to data science and artificial intelligence. PyLearn helps you take your first steps with confidence.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-icon">Py</span> PyLearn</a><span>Keep learning. Keep building. © 2026 PyLearn</span><a href="#home">Back to top ↑</a></footer>
+
+  <div class="modal" id="lessonModal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div class="eyebrow">PYTHON LESSON</div>
+      <h2 id="modalTitle">Introduction to Python</h2>
+      <p id="modalDescription">Python is a beginner-friendly programming language.</p>
+      <div class="modal-example"><span>EXAMPLE</span><code id="modalCode">print("Hello, world!")</code></div>
+      <button class="button button-primary" id="modalDone">Got it!</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
